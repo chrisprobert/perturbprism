@@ -1,0 +1,52 @@
+{
+  "manifest": {
+    "suite": "canonical_4suite",
+    "benchmark_name": "openproblems_drug_pbmc",
+    "short_label": "OpenProblems PBMC Drug",
+    "modality": "small_molecule_drug",
+    "control_value": "Dimethyl Sulfoxide",
+    "context_lineages": [
+      "t cell"
+    ],
+    "query_lineages": [
+      "myeloid leukocyte",
+      "lymphocyte of b lineage"
+    ],
+    "n_perturbations": 14,
+    "n_evaluated_splits": 28,
+    "n_context_cells": 23034,
+    "n_query_ctrl_cells": 2848,
+    "n_gt_holdout_cells": 9496,
+    "public_npz": "/tmp/tmp6wf70rgy/splits/public_blind/openproblems_drug_pbmc.npz",
+    "public_npz_sha256": "36b09deb8caa652509fd8ec1f86442dd7d9705385c2aea3cdbca63e3652a9322",
+    "private_gt_npz": "/tmp/tmp6wf70rgy/splits/private_gt/openproblems_drug_pbmc_gt.npz",
+    "private_gt_npz_sha256": "f288b226499529f5484517147f54e44fa566100c84c1aa13848a31e4bfa228f4",
+    "leakage_audit": {
+      "context_lineages": [
+        "t cell"
+      ],
+      "query_lineages": [
+        "lymphocyte of b lineage",
+        "myeloid leukocyte"
+      ],
+      "gt_lineages": [
+        "lymphocyte of b lineage",
+        "myeloid leukocyte"
+      ],
+      "context_query_lineage_overlap_count": 0,
+      "query_input_control_purity": 1.0,
+      "zero_context_holdout_overlap": true,
+      "test_ctrl_pure_control": true
+    }
+  },
+  "subspace_summary": {
+    "d_hvg": 0.4844224321295763,
+    "d_deg50": 0.6159815672172523,
+    "pds": 0.9120879120879122,
+    "dir_match": 0.8546634894422792,
+    "de_overlap_at_50": 0.12142857142857144,
+    "unscaled_r2_deg50": -2.321950931779305,
+    "num_evaluated_splits": 28,
+    "num_perturbations": 14
+  }
+}

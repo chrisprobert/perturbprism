@@ -1,0 +1,21 @@
+benchmark,model_id,display_name,n_perturbations,n_splits,d_hvg_mean,d_hvg_sem,d_hvg_ci95_low,d_hvg_ci95_high,d_deg50_mean,d_deg50_sem,d_deg50_ci95_low,d_deg50_ci95_high,pds_mean,pds_sem,dir_match_mean,dir_match_sem
+openproblems_drug_pbmc,ablate_step0_perturb_mean,1. Linear Shift (PerturbMean),14,28,0.391752,0.047562,0.300371,0.486340,0.499293,0.060696,0.380947,0.621679,0.939560,0.033269,0.452384,0.067045
+openproblems_drug_pbmc,ablate_step1_ctx_weighted,2. + Context Similarity Weighting,14,28,0.391752,0.047562,0.300371,0.486340,0.499293,0.060696,0.380947,0.621679,0.939560,0.033269,0.452384,0.067045
+openproblems_drug_pbmc,ablate_step2_splithalf_wiener,3. + Split-Half Wiener (64d SVD + t⁴),14,28,0.430493,0.046099,0.341261,0.520883,0.512258,0.058135,0.398614,0.628973,0.939560,0.033269,0.659880,0.042688
+openproblems_drug_pbmc,ablate_step3_basal_vq_kd,"4. + Basal Gate g(μ_B), V_B & Target KD",14,28,0.465311,0.047802,0.371873,0.557857,0.587895,0.062277,0.462355,0.706990,0.912088,0.043454,0.756335,0.033246
+openproblems_drug_pbmc,ablate_step4_subspace_full,5. + Closed-Form Realization (Subspace),14,28,0.476440,0.046393,0.385654,0.566125,0.607879,0.054018,0.498141,0.711194,0.917582,0.042529,0.819130,0.023017
+replogle_perturbseq,ablate_step0_perturb_mean,1. Linear Shift (PerturbMean),8,8,0.262246,0.066516,0.139710,0.395805,0.493463,0.082671,0.321402,0.642409,0.803571,0.056157,0.733382,0.043048
+replogle_perturbseq,ablate_step1_ctx_weighted,2. + Context Similarity Weighting,8,8,0.417714,0.055299,0.316764,0.530510,0.753218,0.034703,0.689546,0.824849,0.964286,0.033836,0.830155,0.048426
+replogle_perturbseq,ablate_step2_splithalf_wiener,3. + Split-Half Wiener (64d SVD + t⁴),8,8,0.485430,0.043417,0.407439,0.574732,0.775054,0.034384,0.710740,0.845349,0.964286,0.033836,0.869389,0.060158
+replogle_perturbseq,ablate_step3_basal_vq_kd,"4. + Basal Gate g(μ_B), V_B & Target KD",8,8,0.512470,0.041775,0.435717,0.598690,0.784635,0.035207,0.716825,0.854224,1.000000,0.000000,0.870007,0.061986
+replogle_perturbseq,ablate_step4_subspace_full,5. + Closed-Form Realization (Subspace),8,8,0.524939,0.043623,0.444504,0.613906,0.777474,0.038577,0.702946,0.853143,1.000000,0.000000,0.869190,0.062074
+tahoe_drug_benchmark,ablate_step0_perturb_mean,1. Linear Shift (PerturbMean),8,8,0.318209,0.032967,0.257470,0.385394,0.665096,0.076534,0.505564,0.798173,1.000000,0.000000,0.772976,0.054046
+tahoe_drug_benchmark,ablate_step1_ctx_weighted,2. + Context Similarity Weighting,8,8,0.318209,0.032967,0.257470,0.385394,0.665096,0.076534,0.505564,0.798173,1.000000,0.000000,0.772976,0.054046
+tahoe_drug_benchmark,ablate_step2_splithalf_wiener,3. + Split-Half Wiener (64d SVD + t⁴),8,8,0.359798,0.030620,0.301824,0.420092,0.660541,0.063748,0.531403,0.779282,0.964286,0.033204,0.783452,0.053806
+tahoe_drug_benchmark,ablate_step3_basal_vq_kd,"4. + Basal Gate g(μ_B), V_B & Target KD",8,8,0.364559,0.033399,0.300453,0.428752,0.651689,0.059043,0.533935,0.765255,0.964286,0.033204,0.759563,0.051865
+tahoe_drug_benchmark,ablate_step4_subspace_full,5. + Closed-Form Realization (Subspace),8,8,0.393772,0.033244,0.328782,0.457119,0.698679,0.043900,0.619041,0.790468,0.928571,0.036118,0.759563,0.051865
+liver_donor_icl,ablate_step0_perturb_mean,1. Linear Shift (PerturbMean),4,68,0.576639,0.009506,0.558914,0.593760,0.798956,0.016122,0.768796,0.829279,0.833333,0.144343,0.825602,0.014109
+liver_donor_icl,ablate_step1_ctx_weighted,2. + Context Similarity Weighting,4,68,0.576639,0.009506,0.558914,0.593760,0.798956,0.016122,0.768796,0.829279,0.833333,0.144343,0.825602,0.014109
+liver_donor_icl,ablate_step2_splithalf_wiener,3. + Split-Half Wiener (64d SVD + t⁴),4,68,0.576512,0.009511,0.558764,0.593631,0.798783,0.016197,0.768483,0.829236,0.833333,0.144343,0.825819,0.014101
+liver_donor_icl,ablate_step3_basal_vq_kd,"4. + Basal Gate g(μ_B), V_B & Target KD",4,68,0.582848,0.009329,0.562048,0.600155,0.804693,0.013982,0.779231,0.832038,0.833333,0.144343,0.839748,0.020173
+liver_donor_icl,ablate_step4_subspace_full,5. + Closed-Form Realization (Subspace),4,68,0.597670,0.006172,0.584311,0.607167,0.802588,0.012047,0.776832,0.826750,0.833333,0.144343,0.875347,0.021206

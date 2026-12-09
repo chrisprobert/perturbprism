@@ -1,0 +1,16 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+uv.lock
+
+# Downloaded datasets, generated splits, and predictions (keep bundled vocab/)
+benchmarks/data/raw/
+benchmarks/data/splits/
+benchmarks/data/predictions/
+benchmarks/data/dl_work/

@@ -1,0 +1,21 @@
+comparator_id,comparator_name,family,metric,delta_bench_macro,ci95_bench_low,ci95_bench_high,bootstrap_p_bench_macro,delta_pert_macro,ci95_pert_low,ci95_pert_high,wilcoxon_p,wins,ties,losses
+pca_ridge,"PCA + Ridge (Ahlmann-Eltze et al., 2025)",linear_subspace,d_hvg,0.039310,0.014238,0.060421,8.000000e-04,0.069387,0.061325,0.077490,2.024578e-55,540,0,173
+pca_ridge,"PCA + Ridge (Ahlmann-Eltze et al., 2025)",linear_subspace,d_deg50,0.049164,-0.024376,0.109316,1.888000e-01,0.170265,0.153074,0.187790,4.707407e-59,557,0,156
+pca_ridge,"PCA + Ridge (Ahlmann-Eltze et al., 2025)",linear_subspace,pds,0.131396,0.057008,0.224974,0.000000e+00,0.129317,0.115517,0.143618,5.012390e-66,528,77,108
+pca_ridge,"PCA + Ridge (Ahlmann-Eltze et al., 2025)",linear_subspace,dir_match,0.081757,0.056694,0.106620,0.000000e+00,0.086564,0.074919,0.098814,2.968533e-41,496,65,152
+perturb_mean,Linear Shift (PerturbMean),linear_subspace,d_hvg,0.050965,0.026123,0.071666,0.000000e+00,0.098901,0.091951,0.106084,8.401717e-99,644,0,69
+perturb_mean,Linear Shift (PerturbMean),linear_subspace,d_deg50,0.013101,-0.060622,0.072903,6.992000e-01,0.103438,0.090877,0.115578,2.390389e-52,542,0,171
+perturb_mean,Linear Shift (PerturbMean),linear_subspace,pds,0.075661,0.002010,0.169630,2.660000e-02,0.018938,0.008403,0.029520,1.312178e-01,283,145,285
+perturb_mean,Linear Shift (PerturbMean),linear_subspace,dir_match,0.133331,0.107330,0.159565,0.000000e+00,0.198168,0.182338,0.214062,1.244528e-65,549,62,102
+zero_ctrl,Unperturbed Control (Zero Shift),floor,d_hvg,0.428694,0.341603,0.508852,0.000000e+00,0.351742,0.337332,0.366610,3.197555e-115,677,0,36
+zero_ctrl,Unperturbed Control (Zero Shift),floor,d_deg50,0.566622,0.456286,0.669775,0.000000e+00,0.548713,0.527677,0.569684,1.773153e-110,662,0,51
+zero_ctrl,Unperturbed Control (Zero Shift),floor,pds,0.423004,0.407704,0.435030,0.000000e+00,0.365087,0.350151,0.379176,6.336669e-109,658,0,55
+zero_ctrl,Unperturbed Control (Zero Shift),floor,dir_match,0.822578,0.764283,0.877901,0.000000e+00,0.785879,0.773144,0.798727,1.289789e-118,713,0,0
+nearest_celltype,Nearest Cell Type Shift,linear_subspace,d_hvg,0.040172,0.016282,0.060871,4.000000e-04,0.064250,0.059343,0.069207,1.661012e-88,629,0,84
+nearest_celltype,Nearest Cell Type Shift,linear_subspace,d_deg50,-0.003765,-0.075557,0.054273,9.318000e-01,0.061636,0.051946,0.071468,2.133990e-32,496,0,217
+nearest_celltype,Nearest Cell Type Shift,linear_subspace,pds,0.079528,0.005934,0.173404,2.000000e-03,0.028070,0.018185,0.038212,4.126596e-05,316,143,254
+nearest_celltype,Nearest Cell Type Shift,linear_subspace,dir_match,0.121272,0.095724,0.146699,0.000000e+00,0.171615,0.157085,0.186378,2.658764e-56,526,74,113
+linear_ridge_transfer,Linear Ridge Transfer (64d SVD Modules),linear_subspace,d_hvg,0.056419,0.030202,0.078372,0.000000e+00,0.125979,0.114667,0.137445,9.377540e-76,593,0,120
+linear_ridge_transfer,Linear Ridge Transfer (64d SVD Modules),linear_subspace,d_deg50,0.029808,-0.041263,0.086449,4.098000e-01,0.164641,0.147139,0.183012,2.272731e-63,565,0,148
+linear_ridge_transfer,Linear Ridge Transfer (64d SVD Modules),linear_subspace,pds,0.124245,0.050095,0.218356,0.000000e+00,0.104195,0.087003,0.121300,1.333313e-38,460,101,152
+linear_ridge_transfer,Linear Ridge Transfer (64d SVD Modules),linear_subspace,dir_match,0.062912,0.041598,0.082307,0.000000e+00,0.111138,0.099622,0.122988,1.835100e-70,563,76,74

@@ -1,0 +1,88 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "perturbprism"
+version = "1.0.0"
+description = "Closed-form cross-cell-type single-cell perturbation prediction (<1s CPU)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Chris Probert", email = "csprobert@gmail.com" }]
+keywords = [
+    "single-cell",
+    "perturbation-prediction",
+    "transcriptomics",
+    "virtual-cell",
+    "bioinformatics",
+    "scRNA-seq",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/chrisprobert/perturbprism"
+Repository = "https://github.com/chrisprobert/perturbprism"
+Issues = "https://github.com/chrisprobert/perturbprism/issues"
+
+[project.optional-dependencies]
+anndata = [
+    "anndata>=0.10",
+    "pandas>=2.0",
+]
+benchmarks = [
+    "anndata>=0.10",
+    "pandas>=2.0",
+    "h5py>=3.9",
+    "matplotlib>=3.8",
+    "huggingface-hub>=0.23",
+]
+dl = [
+    "torch>=2.3",
+    "scvi-tools>=1.1",
+    "transformers>=4.40,<4.50",
+    "safetensors>=0.4.2",
+    "accelerate>=0.30",
+]
+gcs = [
+    "google-cloud-storage>=2.14",
+]
+dev = [
+    "pytest>=8.0",
+    "anndata>=0.10",
+    "pandas>=2.0",
+    "h5py>=3.9",
+    "matplotlib>=3.8",
+]
+
+[tool.hatch.build.targets.wheel]
+only-include = ["perturbprism.py"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+    "perturbprism.py",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+    "tests/test_perturbprism.py",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
