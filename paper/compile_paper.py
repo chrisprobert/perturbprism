@@ -69,7 +69,7 @@ def main() -> int:
     print(f"  Main text word count (unheaded)    : {stats['main_text_words']} words  (target: ~1,200; max ~1,600)")
     print(f"  Main display items                 : 2 Figures (Fig. 1, Fig. 2)  (limit: <= 2)")
     print(f"  Main-text references               : {stats['main_references']} refs     (limit: <= 20)")
-    print("  Extended Data items                : 5 (ED Figs. 1-2, ED Tables 1-3; limit: <= 10)")
+    print("  Extended Data items                : 6 (ED Figs. 1-2, ED Tables 1-4; limit: <= 10)")
 
     if stats["abstract_words_hyphen_split"] > 70:
         print("ERROR: Abstract exceeds 70-word Nature Methods Brief Communication limit!", file=sys.stderr)

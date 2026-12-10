@@ -14,3 +14,6 @@ benchmarks/data/raw/
 benchmarks/data/splits/
 benchmarks/data/predictions/
 benchmarks/data/dl_work/
+
+# Internal manuscript review logs
+paper/REVIEW_LOG.md

@@ -149,7 +149,7 @@ def make_fig1_perturbprism_method(doc: Mapping[str, Any]) -> List[Path]:
     # --------------------------------------------------------------------------
     _soft_box(ax, 0.05, 5.56, 12.30, 1.20, fc="#F8FAFC", ec=HAIR, lw=0.9, pad=0.07, z=1)
 
-    ax.text(0.24, 6.56, "PerturbPrism: closed-form cross-cell-type shift estimator (21 fixed constants, 0 learned weights)", fontsize=8.6, fontweight="bold", color=INK, va="center", zorder=3)
+    ax.text(0.24, 6.56, "PerturbPrism: closed-form cross-cell-type shift estimator (21 frozen scalar constants, no gradient training)", fontsize=8.6, fontweight="bold", color=INK, va="center", zorder=3)
     ax.text(8.42, 6.56, "Non-negative single-cell realization (per gene $g$)", fontsize=8.6, fontweight="bold", color=INK, va="center", zorder=3)
     ax.plot([8.20, 8.20], [5.68, 6.66], color=HAIR, lw=0.95, zorder=2)
 
@@ -311,8 +311,8 @@ def make_fig1_perturbprism_method(doc: Mapping[str, Any]) -> List[Path]:
     ax.plot([0.05, 12.35], [2.98, 2.98], color=HAIR, lw=1.0, zorder=1)
     ax.plot([5.88, 5.88], [0.16, 2.86], color=HAIR, lw=0.9, zorder=1)
 
-    ax.text(0.08, 2.75, "e  Stepwise ablation on 111 held-out development tasks", fontsize=8.6, fontweight="bold", color=INK, va="center")
-    ax.text(0.08, 2.53, "Disjoint from all test benchmarks; 21 constants locked here", fontsize=6.75, color=MUTED, va="center")
+    ax.text(0.08, 2.75, "e  Stepwise ablation on 111 held-out validation tasks", fontsize=8.6, fontweight="bold", color=INK, va="center")
+    ax.text(0.08, 2.53, "Pre-test mv_report gate (disjoint from tuning & test splits)", fontsize=6.75, color=MUTED, va="center")
 
     ab_rows = doc["mv_report_ablation"]
     ab_labels = [
@@ -471,7 +471,7 @@ def make_fig2_benchmark_comparison(doc: Mapping[str, Any]) -> List[Path]:
         Patch(facecolor="#38BDF8", label="Published Single-Cell FMs (52M–650M)"),
         Patch(facecolor=VIOLET, label="CellGemma-E4B (4.5B, Tahoe* in training)"),
         Patch(facecolor=ROSE_SOFT, edgecolor=ROSE, linewidth=0.8, label="Constant Negative Controls (μall, μ0)"),
-        Line2D([0], [0], color=TEAL_DARK, ls="--", lw=1.2, label="50/50 Split-Half Pseudoreplicate Ceiling (Miller et al., 2026)"),
+        Line2D([0], [0], color=TEAL_DARK, ls="--", lw=1.2, label="50/50 Split-Half Pseudoreplicate (replicate-noise reference; Miller et al., 2026)"),
     ]
     ax_leg.legend(handles=leg_handles, loc="center", ncol=4, frameon=False, fontsize=7.1, columnspacing=1.05, handlelength=1.3)
 
@@ -749,7 +749,7 @@ def make_ed_fig1_calibration_and_paired(doc: Mapping[str, Any]) -> List[Path]:
     ax_b.get_xticklabels()[-1].set_fontweight("bold")
     ax_b.get_xticklabels()[-1].set_color(TEAL_DARK)
     ax_b.set_ylim(0.0, 0.89)
-    ax_b.set_ylabel("Replogle CRISPRi Mean Calibrated Score ↑", fontsize=7.2, color=SLATE)
+    ax_b.set_ylabel("CRISPRi Mean Calibrated Score ↑", fontsize=7.2, color=SLATE)
     ax_b.set_title("b  Pretraining overlap vs. unseen CRISPRi", fontsize=8.4, fontweight="bold", loc="left", pad=10)
     ax_b.legend(loc="upper left", frameon=False, fontsize=6.0)
 
