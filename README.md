@@ -87,6 +87,12 @@ pred_cells = model.predict(X_target_ctrl, cell_types=target_cell_types)
 
 ## How PerturbPrism Works
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chrisprobert/perturbprism/main/figures/paper_fig1_perturbprism_method.png" alt="Fig. 1: Architecture, response formulation, and cross-cell-type benchmark accuracy of PerturbPrism" width="100%"/>
+</p>
+
+> **Fig. 1 | Architecture, response formulation, and cross-cell-type benchmark accuracy of PerturbPrism.** Closed-form pseudobulk transfer equation and non-negative single-cell realization (top), analytical response curves of the four closed-form operations (**a–d**), stepwise component ablation across 111 held-out pre-test validation tasks (**e**), and held-out cross-cell-type Mean Calibrated Score across primary human PBMC drugs, multi-lineage CRISPRi knockdowns, and Tahoe-100M cancer drugs (**f**).
+
 Everything is implemented transparently in [`perturbprism.py`](perturbprism.py) across four closed-form components plus non-negative single-cell realization:
 
 1. **Weight similar reference cell types** (`compute_context_weights`):
@@ -103,6 +109,12 @@ Everything is implemented transparently in [`perturbprism.py`](perturbprism.py) 
 ---
 
 ## Headline Benchmark Results
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chrisprobert/perturbprism/main/figures/paper_fig2_benchmark_comparison.png" alt="Fig. 2: Zero-shot cross-cell-type perturbation prediction across model families" width="100%"/>
+</p>
+
+> **Fig. 2 | Zero-shot cross-cell-type perturbation prediction across model families.** Synchronized comparison of PerturbPrism against 12 published foundation, deep generative, and linear comparators anchored between constant negative controls and 50/50 split-half pseudoreplicates across three held-out cross-cell-type perturbation benchmarks (**a–d**; error bars show 95% perturbation-clustered bootstrap CIs, $B = 10{,}000$), per-dataset accuracy across drug, CRISPRi, and human liver donor benchmarks (**e**), and scaling across seven screens ($P = 713$ perturbations, $S = 986$ cell-type splits; **f**).
 
 Equal-weighted mean across three held-out cross-cell-type perturbation benchmarks — **Human PBMC Drugs** (Burkhardt et al., 2023; 14 drugs), **Unseen Multi-Lineage Replogle CRISPRi** (Replogle et al., 2022; 20 knockdowns), and **Tahoe-100M Cancer Drugs** (Zhang et al., 2025; 8 drugs) — evaluated on calibrated metrics anchored between constant negative controls ($\mu_0$, $\mu_{\text{all}}$) and synthetic 50/50 split-half pseudoreplicates (Miller et al., *Nat. Biotechnol.* 2026; $B = 10{,}000$ perturbation-clustered bootstrap draws):
 
